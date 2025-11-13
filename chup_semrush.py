@@ -103,7 +103,6 @@ def chup_semrush_tu_dong():
                     break
                 except:
                     continue
-
             if not password_field:
                 print("⚠ Không tìm thấy ô password!")
                 return chup_semrush_thu_cong()
